@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-cost-analyzer"
+version = "1.0.0"
+description = "Token economics toolkit for production AI systems"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "Josh Mena", email = "josh.mena@proton.me"}]
+keywords = ["llm", "cost", "token-economics", "model-routing", "ai"]
+
+dependencies = [
+    "anthropic>=0.40.0",
+]
